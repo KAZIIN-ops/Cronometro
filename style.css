@@ -1,0 +1,56 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+
+  --primary-color: rgb(51, 74, 79);
+}
+*{
+  box-sizing: border-box;
+  outline:  0;
+
+}
+body{
+  margin: 0;
+  padding: 0;
+  background:var(--primary-color) ;
+  font-size: 1.5rem;
+}
+.Container{
+  background: white;
+  max-width: 940px;
+  margin: 240px auto;
+  padding: 10px;
+  
+}
+form input{
+  display: flex;
+display:inline-block ;
+width: 15%;
+margin-bottom: 0px;
+margin-left: 0%;
+}
+form input {
+  font-size: 24px;
+  height: 30px;
+  padding:  0 20px;
+}
+form input:focus{
+  inset:4px solid black ;
+}
+
+
+h1{
+  margin-left:35%;
+  font-size: 3rem;
+  color: rgb(23, 23, 163);
+  
+}
+.relogio{
+padding: 20px;
+margin: 20px;
+margin-top: 0px;
+font-size: 5rem;
+display: flex;
+
+}
